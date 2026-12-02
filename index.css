@@ -1,0 +1,82 @@
+body {
+    font-family: Calibri;
+}
+
+
+header{
+    display:flex;
+    justify-content: space-between;
+    background-image: url(assets/vase.png);
+    height: 100vh;
+}
+
+p {
+    font-size: 20px;
+}
+
+h2{
+    font-size: 22px;
+}
+
+#navigation{
+display: flex;
+gap: 1rem;
+font-size: 22px;
+padding: 20px;
+list-style: none;
+}
+
+#bg-image{
+position: absolute;
+z-index: -1;
+width: 100%;
+}
+
+#introduktion{
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+    background-color: rgb(86, 83, 83);
+    color: rgb(216, 204, 191);
+    padding-left: 32px;
+    padding-top: 32px;
+}  
+  
+#introduktion-tekst{
+    width: 700px;
+}
+
+#about-button{
+    background-color: rgb(135, 148, 80);
+    color: rgb(216, 204, 191);
+    border: none;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+#about-button:hover {
+    background-color: rgb(135, 148, 110);
+    cursor: pointer;
+}
+
+#gif {
+    border-radius: 150px;
+    margin-top: 50px;
+    padding-right: 32px;
+    /*mask-image: url(assets/mask.svg);
+    -webkit-mask-image: url(assets/mask.svg);*/
+    /*mask-image: radial-gradient(black 65%, transparent 70%);*/
+    /*Den hvide figur er tegnet i photoshop uden baggrund, ved hjælp af mask kan vi indsætte min gif i formen.*/
+}
+
+#logo {
+    display: flex;
+    justify-content: flex-start;
+}
+
+#contact-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
