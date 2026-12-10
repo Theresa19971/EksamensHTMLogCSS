@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,38 +8,120 @@
     <link rel="stylesheet" href="index.css">
     <!--Jeg har refereret alle siderne til den samme CSS, for nemmere overblik-->
 </head>
+
 <body>
-    <p>
-        Lær mig bedre at kende</p>
+    <header class="header">
+        <nav>
+            <a href="index.html"><img id="logo" src="assets/logo.png" height="100" id="logo"></a>
 
-    <p>Hvem er jeg?</p>
+            <ul>
+                <li><a class="navbar-link" href="projects.html">Projekter</a></li>
+                <li><a class="navbar-link" href="about.html">Om mig</a></li>
+                <li><a class="navbar-link" href="contact.html">Kontakt</a></li>
+            </ul>
+        </nav>
 
-<p>Mit navn er Theresa, jeg er 29 år, og studerer til dagligt multimediedesigner i Odense. Egentlig er jeg oprindeligt uddannet pædagog, men savnede mere roligt arbejde, hvor jeg har mere tid til andre projekter. 
-Jeg er en stor menneskekender, og benytter stadig min relations uddannelse, i mit multimediedesigner virke. Min pædagogiske uddannelse har givet mig en stærk forståelse for andre mennesker, relationer og kommunikation, som jeg i dag tager med mig ind i arbejdet som multimediedesigner.
-I mit multimediedesigner virke tror jeg på, at forståelse for andre mennesker skaber de bedste designløsninger. 
-Som multimediedesigner interessere jeg mig især for webdesign og visuel kommunikation. Jeg motiveres af at lære nyt, og udvikle mine færdigheder. 
-</p>
+        <!--Vi har sat min header i en class, og derefter kaldt den header, fordi jeg genbruger samme header på alle undersider.
+        Navigationbar..Her har jeg lavet en listitem der refferer til kategoriens htmlside, og efterfølgende har jeg sat den til at hedde kategorinavnet. 
+Fordi jeg er ved at lave navigationsbar. Så projects.html er siden Projekterne skal være på. Projekt er navnet på elementet i navigationsbaren-->
 
-<p> Kreativitet er en stor del af min hverdag, både professionelt og personligt. Du kan derfor se mig med mange forskellige projekter i hænderne. 
-Jeg både maler, arbejder i glasperler, tegner med fedtkridt, digitale illustrationer, og sågar engang imellem med ler i hænderne. Jeg benytter også ganske tit diverse kreative caféer rundt i Odenses gader, og har faste veninder jeg tager med mig rundt. Jeg kan simpelthen ikke lade vær, da det er sådan jeg finder ro, inspiration og balance i hverdagen. Jeg deler ud af mine endelige produkter, både til familie og venner. 
-</p> 
+    </header>
+    <!--<hr class="hr">-->
 
-<p>
-Som samarbejdspartner…</p> 
-<p>
-Er jeg en person der både trives i samarbejdet med andre, men ligeså meget i selvstændige opgaver. Jeg bidrager med kreativitet, struktur og en lethed i smil og kommunikation. 
-At arbejde med mig betyder, at man har en engageret, imødekommende, menneskeinteresseret person. Jeg er især skarp på mine relationer, og tror på at et godt samarbejde, kræver tillid, fælles mål og plads både fagligt og personligt.
-</p> 
+    <!--Min streg(hr) har fået et Id, så vi kunne fjerne dens margin-->
 
-<p>
-Når skærmen ikke er tændt…</p> 
-<p>
-Finder du mig sammen med min familie, venner, eller hjemme i huset med min forlovede. Min forlovede er til daglig software ingeniør, og bruger meget tid på programmering både hjemme og på arbejdet. Sammen med ham, sidder vi og udvider min egen arbejdspalette. Han er en god hjælp, og styrke i min programmeringsrejse. 
-Programmering er derfor også sneget sig stille ind, og jeg nyder at bruge tid på dette. 
+    <section class="about-me">
+        <div>
+            <h2>Hvem er jeg?</h2>
+            <p>Mit navn er Theresa, jeg er 29 år, og studerer til dagligt multimediedesigner i Odense. Egentlig er jeg
+                oprindeligt uddannet pædagog, men savnede mere roligt arbejde, hvor jeg har mere tid til andre
+                projekter.
+                I mit multimediedesigner virke tror jeg på, at forståelse for andre mennesker skaber de bedste
+                designløsninger. Jeg motiveres af at lære nyt, og derunder at kunne udvikle mine færdigheder.
+                Jeg motiveres derudover også af at omsætte idéer til konkrete digitale produkter og finder stor værdi i
+                både den kreative proces og den tekniske udførelse.
+                Som multimediedesigner arbejder jeg med visuel kommunikation, digitalt design og kreative løsninger,
+                hvor jeg kombinerer æstetik med funktionalitet.
 
-Tak fordi du læste med!
-Venlig hilsen herfra!
-</p>
-    
+                Jeg er en stor menneskekender, og benytter dog stadig min relations uddannelse, i mit multimediedesigner
+                virke. Min pædagogiske uddannelse har givet mig en stærk forståelse for andre mennesker, relationer og
+                kommunikation, som jeg i dag tager med mig ind i arbejdet som multimediedesigner.
+            </p>
+        </div>
+
+        <div class="about-me__billede">
+            <img src="assets/AboutPictures/medkamera.jpg" height="400">
+        </div>
+    </section>
+
+
+
+    <!--about-me har et id, fordi denne sektion kun findes én gang på siden. about-me-tekst og about-me-billede bruger classes, fordi den samme struktur og styling genbruges flere gange. -->
+    <section class="about-me about-me--reverse">
+        <div class="about-me__tekst">
+            <h2>Kreative evner</h2>
+            <p> Kreativitet er en stor del af min hverdag, både professionelt og personligt. Du kan derfor se mig med
+                mange forskellige projekter i hænderne.
+                Jeg både maler, arbejder i glasperler, tegner med fedtkridt, digitale illustrationer, og sågar engang
+                imellem med ler i hænderne. Jeg benytter også ganske tit diverse kreative caféer rundt i Odenses gader,
+                og har faste veninder jeg tager med mig rundt. Jeg kan simpelthen ikke lade vær, da det er sådan jeg
+                finder ro, inspiration og balance i hverdagen. Jeg deler ud af mine endelige produkter, både til familie
+                og venner.
+            </p>
+            <h2>Som samarbejdspartner…</h2>
+            <p>
+                Er jeg en person der både trives i samarbejdet med andre, men ligeså meget i selvstændige opgaver. Jeg
+                bidrager med kreativitet, struktur og en lethed i smil og kommunikation.
+                At arbejde med mig betyder, at man har en engageret, imødekommende, menneskeinteresseret teammate. Min
+                baggrund som pædagog har styrket mine relationelle kompetencer
+                og min forståelse for brugernes behov, mens min uddannelse som multimediedesigner
+                har udviklet mine evner inden for design, visuel formidling og digital problemløsning. Jeg tror på, at
+                de bedste resultater skabes gennem tillid,
+                fælles mål og et stærkt samarbejde, hvor der er plads til både faglighed, kreativitet og personlig
+                udvikling.
+            </p>
+
+        </div>
+
+        <div class="about-me__billede">
+            <img src="assets/AboutPictures/portrætgræn1.JPG" height="400">
+        </div>
+    </section>
+
+
+    <section class="about-me">
+        <div class="about-me__tekst">
+            <h2>Når skærmen ikke er tændt…</h2>
+            <p>Finder du mig sammen med min familie, venner, eller hjemme i huset med min forlovede. Min forlovede er
+                til daglig software ingeniør, og bruger meget tid på programmering både hjemme og på arbejdet. Sammen
+                med ham, sidder vi og udvider min egen arbejdspalette. Han er en god hjælp, og styrke i min
+                programmeringsrejse.
+                Programmering er derfor også sneget sig stille ind, og jeg nyder at bruge tid på dette.
+
+                Tak fordi du læste med!
+                Venlig hilsen herfra!</p>
+
+        </div>
+
+        <div class="about-me__billede">
+            <img src="assets/AboutPictures/Isterning.JPG" height="400">
+        </div>
+    </section>
+
+
+    <footer>
+        <p>
+            Skal vi samarbejde?
+        </p>
+        <a href="contact.html" class="btn">Kontakt mig</a>
+
+        <address>
+            <a href="mailto: thresa@live.dk">thresa@live.dk</a>
+            <a href="tel:+45288324XX">+45 28 823 24 XX</a>
+        </address>
+
+    </footer>
+
 </body>
+
 </html>

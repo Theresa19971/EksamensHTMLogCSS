@@ -1,13 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projekter</title>
     <link rel="stylesheet" href="index.css">
-    <!--Jeg har refereret alle siderne til den samme CSS, for nemmere overblik-->
 </head>
+
 <body>
-    
+
+    <!--Jeg har refereret alle siderne til den samme CSS, for nemmere overblik-->
+    <header class="header">
+        <nav>
+            <a href="index.html"><img id="logo" src="assets/logo.png" height="100" id="logo"></a>
+
+            <ul>
+                <li><a class="navbar-link" href="projects.html">Projekter</a></li>
+                <li><a class="navbar-link" href="about.html">Om mig</a></li>
+                <li><a class="navbar-link" href="contact.html">Kontakt</a></li>
+            </ul>
+        </nav>
+
+        <!--Vi har sat min header i en class, og derefter kaldt den header, fordi jeg genbruger samme header på alle undersider.
+        Navigationbar..Her har jeg lavet en listitem der refferer til kategoriens htmlside, og efterfølgende har jeg sat den til at hedde kategorinavnet. 
+Fordi jeg er ved at lave navigationsbar. Så projects.html er siden Projekterne skal være på. Projekt er navnet på elementet i navigationsbaren-->
+
+    </header>
+
+
+
+    <div class="card-container">
+        <div class="card">
+            <img src="assets/Projekter/Pentool/pentool2Photoshop.png" alt="">
+            <div class="card-text">
+                <h3>Pentool Portræt</h3>
+                <p>Digitalt selvportræt skabt i Adobe Illustrator ved hjælp af Pen Tool og vektortegning.</p>
+                <a href="Pentool.html" class="btn">Læs mere</a>
+            </div>
+        </div>
+        <!--Jprojekt1 sat ind i en card container, med en knap der hedder læs mere-->
+
+
+        <div class="card">
+            <video src="assets/Projekter/Ohavsmuseum/Celle.mp4" alt="">
+            </video>
+            <div class="card-text">
+                <h3>Øhavsmuseet i Faaborg</h3>
+                <p>Konceptudvikling af en interaktiv museumsoplevelse med fokus på formidling, brugerinddragelse og
+                    oplevelsesdesign. Skabt i Adobe After Effects.</p>
+                <a href="ohavsmuseum.html" class="btn">Læs mere</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/Projekter/Movingart/Edvard_Munch_-_The_Scream_-_Google_Art_Project.jpg" alt="">
+            </video>
+            <div class="card-text">
+                <h3>Skriget af Edvard Munch nyfortolket</h3>
+                <p>Animering af Edvard Munchs Skriget i After Effects med fokus på bevægelse og stemningsskabelse.</p>
+                <a href="movingart.html" class="btn">Læs mere</a>
+            </div>
+        </div>
+
+
+
+        <div class="card">
+            <img src="assets/Projekter/GIF/hopgif.gif" alt="">
+            <div class="card-text">
+                <h3>GIF</h3>
+                <p>Animeret GIF skabt i Photoshop med fokus på timing, bevægelse og visuel effekt. Billeder taget i
+                    professionelt studie.</p>
+                <a href="gif.html" class="btn">Læs mere</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/Projekter/InfluencerNews/Influencerappbillede.png" alt="">
+            <div class="card-text">
+                <h3>Influencer Nyhedsapp</h3>
+                <p>App-prototype designet i Figma med fokus på brugeroplevelse, navigation og nyheder om influencere.
+                </p>
+                <a href="influencernews.html" class="btn">Læs mere</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="assets/Projekter/Produktfotografi/RingPackShot.JPG" alt="">
+            <div class="card-text">
+                <h3>Produktfotografi</h3>
+                <p>Professionelle produktbilleder af en ring med fokus på lys, komposition og produktpræsentation.</p>
+                <a href="produktfotografi.html" class="btn">Læs mere</a>
+            </div>
+        </div>
+    </div>
+    <!--Projekter i card container med samme knap og layout som før-->
+
+
+
+    <footer>
+        <p>
+            Skal vi samarbejde?
+        </p>
+        <a href="contact.html" class="btn">Kontakt mig</a>
+
+        <address>
+            <a href="mailto: thresa@live.dk">thresa@live.dk</a>
+            <a href="tel:+45288324XX">+45 28 823 24 XX</a>
+        </address>
+
+    </footer>
 </body>
+
 </html>

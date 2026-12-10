@@ -1,53 +1,118 @@
 body {
     font-family: Calibri;
+    margin: 0;
+    background-color: rgb(240, 236, 230);
 }
 
-
-header{
-    display:flex;
-    justify-content: space-between;
-    background-image: url(assets/vase.png);
-    height: 100vh;
+.header {
+    display: flex;
+    background-color: rgb(240, 236, 230);
+    height: 15vh;
+    position: sticky;
+    top: 0;
 }
 
 p {
     font-size: 20px;
+    line-height: 1.5;
 }
 
-h2{
+h2 {
+    font-size: 24px;
+}
+
+footer {
+    background-color: rgb(86, 83, 83);
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+
+    border-top: 2px solid rgb(45, 62, 25);
+}
+
+footer>p {
+    color: rgb(240, 236, 230);
+}
+
+footer > address {
+    margin-top: 20px;
+}
+
+footer > address > a {
+    color: rgb(240, 236, 230);
+}
+
+.hr {
+    margin: 0;
+    border-color: rgb(45, 62, 25);
+}
+
+
+nav {
+    display: flex;
     font-size: 22px;
+    padding: 20px;
+    list-style: none;
+    width: 100%;
+    justify-content: space-between;
 }
 
-#navigation{
-display: flex;
-gap: 1rem;
-font-size: 22px;
-padding: 20px;
-list-style: none;
+nav>ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    justify-content: flex-end;
 }
 
-#bg-image{
-position: absolute;
-z-index: -1;
-width: 100%;
+/*Nav er selvfølgelig min Navigationsbar - ul er linksene til mine undersider.
+- men Fordi jeg har sat nav og ul på den her måde, er det linksene inden i min nav, der får stylingen i csss*/
+
+.navbar-link {
+    text-decoration-color: transparent;
+    text-underline-offset: 8px;
+    transition-property: text-decoration-color;
+    transition-duration: 1s;
+    color: rgb(45, 62, 25);
 }
 
-#introduktion{
+/*transparent gør understregen usynlig, underline-offset flytter den nye understreg lidt ned under tekst.
+Transition-duration gør ændringen over 1 sekund*/
+
+.navbar-link:hover {
+    text-decoration-color: rgb(45, 62, 25);
+    transition-property: text-decoration-color;
+    transition-duration: 1s;
+}
+
+/*Hover aktiveres når musen holdes over. Decoration color - gør understregen synlig i farve*/
+
+#logo {
+    display: flex;
+    justify-content: flex-start;
+}
+
+#logo:hover {
+    cursor: pointer;
+}
+
+.index-image {
+    width: 100%;
+}
+
+.introduktion {
     display: flex;
     gap: 200px;
     justify-content: center;
-    background-color: rgb(86, 83, 83);
-    color: rgb(216, 204, 191);
-    padding-left: 32px;
-    padding-top: 32px;
-}  
-  
-#introduktion-tekst{
-    width: 700px;
+    color: rgb(86, 83, 83);
 }
 
-#about-button{
-    background-color: rgb(135, 148, 80);
+.introduktion_tekst {
+    width: 700px;
+    color: rgb(86, 83, 83)
+}
+
+#about-button {
+    background-color: rgb(45, 62, 25);
     color: rgb(216, 204, 191);
     border: none;
     padding: 16px;
@@ -59,24 +124,164 @@ width: 100%;
     cursor: pointer;
 }
 
-#gif {
-    border-radius: 150px;
-    margin-top: 50px;
-    padding-right: 32px;
-    /*mask-image: url(assets/mask.svg);
-    -webkit-mask-image: url(assets/mask.svg);*/
-    /*mask-image: radial-gradient(black 65%, transparent 70%);*/
-    /*Den hvide figur er tegnet i photoshop uden baggrund, ved hjælp af mask kan vi indsætte min gif i formen.*/
+.gif {
+    border-radius: 8px;
+    margin-top: 32px;
+    margin-bottom: 32px;
 }
 
-#logo {
+#contact-header {
     display: flex;
-    justify-content: flex-start;
+    justify-self: center;
+    margin-top: 60px;
 }
 
 #contact-box {
     display: flex;
+    gap: 8px;
     flex-direction: column;
+    justify-self: center;
     justify-content: center;
-
+    border: 2px solid rgb(191, 201, 143);
+    padding: 20px;
+    margin: 60px;
+    text-align: center;
+    width: 600px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
 }
+
+#contact-box button {
+    margin-top: 20px;
+}
+
+/*justify content center er vandret, Text align er lodret*/
+
+.about-me {
+    display: flex;
+    gap: 200px;
+    justify-content: center;
+    color: rgb(86, 83, 83);
+}
+
+.about-me--reverse {
+    flex-direction: row-reverse;
+    background-color: rgb(240, 236, 230);
+    color: rgb(86, 83, 83);
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-top: 100px;
+}
+
+/*Kort-container: Gør kortene til et flex-layout, centrerer dem på siden, lader dem automatisk flytte ned på næste række ved små skærme, 
+    og giver afstand til indholdet ovenfor.*/
+
+.card {
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 1px 1px 2px rgb(127 127 127);
+    margin: 20px;
+}
+
+/*Kort (card): Lys baggrundsfarve, afrundede hjørner, skjuler indhold der går udenfor kortet, tilføjer skygge og luft omkring hvert kort.*/
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/*Billede i kort: Fylder hele kortets bredde. 
+object-fit cover fylder billedet ud i kortet, mens den bevarer aspect ratio, så billedet ikke bliver strukket ud.
+*/
+
+.card video {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/*Video i kort: Fylder hele kortets bredde.
+object-fit cover fylder video ud i kortet, mens den bevarer aspect ratio, så video ikke bliver strukket ud.
+*/
+
+.card-text {
+    padding: 16px;
+}
+
+/*Kort-tekst: Tilføjer indvendig afstand mellem tekst og kortets kanter*/
+
+.card-text h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+/*Overskrift: Sætter størrelsen på overskriften og giver lidt afstand til teksten nedenunder.*/
+
+.card-text p {
+    color: #666;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/*Brødtekst: Gør teksten min valgte farve, øger skriftstørrelsen og forbedrer læsbarheden med linjeafstand.*/
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: rgb(235, 220, 110);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.museum-video {
+    width: 100%;
+    max-width: 800px;
+}
+
+.movingart-video {
+    width: 100%;
+    max-width: 300px;
+}
+
+/*Knap: Laver et link om til en knap med baggrundsfarve, hvid tekst, indvendig afstand og afrundede hjørner.*/
+section {
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-top: 32px;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.justify-content-space-around {
+    justify-content: space-around;
+}
+
+.grid {
+    display: grid;
+}
+
+.grid-col-2 {
+    grid-template-columns: 1fr 1fr;
+}
+
+
+
+/*grid er sat i en klasse, grid-col-2 fordi grid er sat i to kolonner i klassen. 1fr 1fr deler alt plads på siden, i de to kolonner */

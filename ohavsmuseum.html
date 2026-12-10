@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekter</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!--Jeg har refereret alle siderne til den samme CSS, for nemmere overblik-->
+    <header class="header">
+        <nav>
+            <a href="index.html"><img id="logo" src="assets/logo.png" height="100" id="logo"></a>
+
+            <ul>
+                <li><a class="navbar-link" href="projects.html">Projekter</a></li>
+                <li><a class="navbar-link" href="about.html">Om mig</a></li>
+                <li><a class="navbar-link" href="contact.html">Kontakt</a></li>
+            </ul>
+        </nav>
+
+        <!--Vi har sat min header i en class, og derefter kaldt den header, fordi jeg genbruger samme header på alle undersider.
+        Navigationbar..Her har jeg lavet en listitem der refferer til kategoriens htmlside, og efterfølgende har jeg sat den til at hedde kategorinavnet. 
+Fordi jeg er ved at lave navigationsbar. Så projects.html er siden Projekterne skal være på. Projekt er navnet på elementet i navigationsbaren-->
+
+    </header>
+    <section>
+        <h2>
+            Klientsamarbejde med Øhavsmuseet i Faaborg
+        </h2>
+        <video class="museum-video" controls>
+            <source src="assets/Projekter/Ohavsmuseum/Celle.mp4" type="video/mp4">
+        </video>
+        <!-- Jeg har puttet video i en class, da jeg på andre sider også har videoer, og de har forskellig størrelser, 
+     med class, kan jeg nemmere holde dem hver for sig med forskellige mål på-->
+        <h2>Om projektet</h2>
+        <p>
+            I dette projekt har jeg produceret en præsentationsvideo i Adobe After Effects til vores koncept "24 timer i
+            en celle" for Øhavsmuseet i Faaborg. Formålet med videoen var at præsentere vores interaktive idé, baseret
+            på en visuelt engagerende måde hvorefter den skulle give et indblik i, hvordan besøgende kan opleve
+            installationen.
+            Gennem arbejdet med videoen har jeg lært at kombinere billeder, tekst, animationer og overgange for at skabe
+            en sammenhængende fortælling.
+            Jeg har arbejdet med keyframes til at animere elementer og skabe bevægelse, der understøtter budskabet og
+            gør præsentationen mere levende.
+            Refleksion
+            Projektet har givet mig erfaring med visuel formidling og motion design, hvor jeg har haft fokus på at skabe
+            en klar og interessant præsentation af konceptet.
+            Jeg har samtidig fået en bedre forståelse for, hvordan animationer og visuelle effekter kan bruges til at
+            engagere modtageren og styrke kommunikationen af en idé.</p>
+        <hr>
+        <div class="grid grid-col-2">
+            <p>Program</p>
+            <p>Fokusområder</p>
+        </div>
+        <div class="grid grid-col-2">
+            <p>After Effects</p>
+            <div>
+                <p>Animation, motion design, visuel formidling, keyframes, overgange og
+                    videoproduktion.</p>
+                <p>Klientsamarbejde med fokus på interaktivt produkt til styrket
+                    brugeroplevelse.</p>
+            </div>
+        </div>
+
+    </section>
+    <footer>
+        <p>
+            Skal vi samarbejde?
+        </p>
+        <a href="contact.html" class="btn">Kontakt mig</a>
+
+        <address>
+            <a href="mailto: thresa@live.dk">thresa@live.dk</a>
+            <a href="tel:+45288324XX">+45 28 823 24 XX</a>
+        </address>
+
+    </footer>
+</body>
+
+</html>
