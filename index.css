@@ -1,5 +1,5 @@
 body {
-    font-family: Calibri;
+    font-family: Calibri, Arial, Helvetica, sans-serif;
     margin: 0;
     background-color: rgb(240, 236, 230);
 }
@@ -7,18 +7,22 @@ body {
 .header {
     display: flex;
     background-color: rgb(240, 236, 230);
-    height: 15vh;
     position: sticky;
     top: 0;
+    height: 100px;
 }
 
 p {
-    font-size: 20px;
+    font-size: 18px;
     line-height: 1.5;
 }
 
 h2 {
     font-size: 24px;
+}
+
+h3 {
+    font-size: 20px
 }
 
 footer {
@@ -34,11 +38,11 @@ footer>p {
     color: rgb(240, 236, 230);
 }
 
-footer > address {
+footer>address {
     margin-top: 20px;
 }
 
-footer > address > a {
+footer>address>a {
     color: rgb(240, 236, 230);
 }
 
@@ -55,6 +59,7 @@ nav {
     list-style: none;
     width: 100%;
     justify-content: space-between;
+    align-items: center;
 }
 
 nav>ul {
@@ -89,6 +94,7 @@ Transition-duration gør ændringen over 1 sekund*/
 #logo {
     display: flex;
     justify-content: flex-start;
+    height: 40px;
 }
 
 #logo:hover {
@@ -107,22 +113,9 @@ Transition-duration gør ændringen over 1 sekund*/
 }
 
 .introduktion_tekst {
-    width: 700px;
     color: rgb(86, 83, 83)
 }
 
-#about-button {
-    background-color: rgb(45, 62, 25);
-    color: rgb(216, 204, 191);
-    border: none;
-    padding: 16px;
-    border-radius: 8px;
-}
-
-#about-button:hover {
-    background-color: rgb(135, 148, 110);
-    cursor: pointer;
-}
 
 .gif {
     border-radius: 8px;
@@ -160,7 +153,7 @@ Transition-duration gør ændringen over 1 sekund*/
 
 .about-me {
     display: flex;
-    gap: 200px;
+    gap: 100px;
     justify-content: center;
     color: rgb(86, 83, 83);
 }
@@ -169,6 +162,7 @@ Transition-duration gør ændringen over 1 sekund*/
     flex-direction: row-reverse;
     background-color: rgb(240, 236, 230);
     color: rgb(86, 83, 83);
+    align-items: center;
 }
 
 .card-container {
@@ -285,3 +279,52 @@ section {
 
 
 /*grid er sat i en klasse, grid-col-2 fordi grid er sat i to kolonner i klassen. 1fr 1fr deler alt plads på siden, i de to kolonner */
+
+
+@media (max-width: 768px) {
+    .introduktion {
+        flex-direction: column;
+        gap: 0;
+        align-items: center;
+    }
+
+    .about-me {
+        flex-direction: column;
+        gap: 0;
+        align-items: center;
+    }
+
+    .about-me--reverse {
+        flex-direction: column;
+        gap: 0;
+        align-items: center;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    #contact-box {
+        width: 300px;
+    }
+}
+/* Phone */
+
+@media (min-width: 768px) and (max-width: 992px) {
+    .card-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-me {
+        flex-direction: column;
+        gap: 0;
+        align-items: center;
+    }
+
+    .about-me--reverse {
+        flex-direction: column;
+        gap: 0;
+        align-items: center;
+    }
+}
+/* Tablet */
